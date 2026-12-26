@@ -1,0 +1,9 @@
+{
+ "model": "exp6_m1280",
+ "imgsz": 1280,
+ "iou": 0.4,
+ "conf": {
+  "seal": 0.7,
+  "signature": 0.18
+ }
+}

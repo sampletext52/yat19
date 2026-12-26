@@ -1,0 +1,13 @@
+data/
+runs/
+weights/*
+!weights/README.md
+out/
+
+*.pt
+*.pth
+*.zip
+
+.venv/
+__pycache__/
+*.pyc

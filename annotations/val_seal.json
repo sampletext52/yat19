@@ -1,0 +1,530 @@
+{
+"info": {
+"split": "val",
+"selection": "страницы, отобранные по наличию печати",
+"description": "Разметка по изображениям страниц без ручной проверки. Рамки подписей привязаны к строкам PP-OCRv6 из YAT-19.",
+"image_source": "YAT-19, images 1440/images 0.zip"
+},
+"images": [
+{
+"id": 1,
+"file_name": "00278_79_403_0_-_1_29795948.jpg",
+"width": 900,
+"height": 1440
+},
+{
+"id": 2,
+"file_name": "00697_62_127_0_-_10_104113513.jpg",
+"width": 849,
+"height": 1440
+},
+{
+"id": 3,
+"file_name": "00025_79_403_0_-_1_29796074.jpg",
+"width": 1186,
+"height": 1440
+},
+{
+"id": 4,
+"file_name": "00677_62_127_0_-_10_104113216.jpg",
+"width": 1440,
+"height": 1317
+},
+{
+"id": 5,
+"file_name": "00422_62_127_0_-_10_104108947.jpg",
+"width": 1440,
+"height": 1298
+},
+{
+"id": 6,
+"file_name": "00040_88_676_0_-_18_84943331.jpg",
+"width": 1000,
+"height": 1440
+},
+{
+"id": 7,
+"file_name": "00809_62_127_0_-_10_104115390.jpg",
+"width": 817,
+"height": 1440
+},
+{
+"id": 8,
+"file_name": "00559_4_6_0_1.4_537_68460418.jpg",
+"width": 1244,
+"height": 1440
+},
+{
+"id": 9,
+"file_name": "00228_79_403_0_-_1_29795842.jpg",
+"width": 927,
+"height": 1440
+},
+{
+"id": 10,
+"file_name": "00029_88_676_0_-_18_84943207.jpg",
+"width": 979,
+"height": 1440
+},
+{
+"id": 11,
+"file_name": "00443_62_127_0_-_10_104109289.jpg",
+"width": 872,
+"height": 1440
+}
+],
+"annotations": [
+{
+"id": 1,
+"image_id": 1,
+"category_id": 2,
+"bbox": [
+173.0,
+550.5,
+438.5,
+45.0
+],
+"area": 19732.5,
+"iscrowd": 0
+},
+{
+"id": 2,
+"image_id": 1,
+"category_id": 2,
+"bbox": [
+174.7,
+592.5,
+303.2,
+61.3
+],
+"area": 18586.2,
+"iscrowd": 0
+},
+{
+"id": 3,
+"image_id": 1,
+"category_id": 1,
+"bbox": [
+97.9,
+521.3,
+129.6,
+158.4
+],
+"area": 20528.6,
+"iscrowd": 0
+},
+{
+"id": 4,
+"image_id": 2,
+"category_id": 2,
+"bbox": [
+216.0,
+917.3,
+604.8,
+82.1
+],
+"area": 49654.1,
+"iscrowd": 0
+},
+{
+"id": 5,
+"image_id": 2,
+"category_id": 2,
+"bbox": [
+245.8,
+1058.7,
+516.6,
+107.1
+],
+"area": 55327.9,
+"iscrowd": 0
+},
+{
+"id": 6,
+"image_id": 2,
+"category_id": 1,
+"bbox": [
+133.9,
+862.6,
+110.9,
+116.6
+],
+"area": 12930.9,
+"iscrowd": 0
+},
+{
+"id": 7,
+"image_id": 3,
+"category_id": 2,
+"bbox": [
+270.8,
+1072.0,
+823.6,
+75.6
+],
+"area": 62264.2,
+"iscrowd": 0
+},
+{
+"id": 8,
+"image_id": 3,
+"category_id": 2,
+"bbox": [
+352.5,
+1232.6,
+524.0,
+66.8
+],
+"area": 35003.2,
+"iscrowd": 0
+},
+{
+"id": 9,
+"image_id": 3,
+"category_id": 1,
+"bbox": [
+125.3,
+977.8,
+205.9,
+200.2
+],
+"area": 41221.2,
+"iscrowd": 0
+},
+{
+"id": 10,
+"image_id": 4,
+"category_id": 2,
+"bbox": [
+101.6,
+1036.1,
+443.1,
+61.7
+],
+"area": 27339.3,
+"iscrowd": 0
+},
+{
+"id": 11,
+"image_id": 4,
+"category_id": 2,
+"bbox": [
+368.2,
+1191.6,
+330.0,
+55.9
+],
+"area": 18447.0,
+"iscrowd": 0
+},
+{
+"id": 12,
+"image_id": 4,
+"category_id": 1,
+"bbox": [
+61.9,
+1068.5,
+108.0,
+109.4
+],
+"area": 11815.2,
+"iscrowd": 0
+},
+{
+"id": 13,
+"image_id": 5,
+"category_id": 2,
+"bbox": [
+62.9,
+393.4,
+603.2,
+49.8
+],
+"area": 30039.4,
+"iscrowd": 0
+},
+{
+"id": 14,
+"image_id": 5,
+"category_id": 2,
+"bbox": [
+60.1,
+450.6,
+595.3,
+43.6
+],
+"area": 25955.1,
+"iscrowd": 0
+},
+{
+"id": 15,
+"image_id": 5,
+"category_id": 2,
+"bbox": [
+50.2,
+478.6,
+622.5,
+73.2
+],
+"area": 45567.0,
+"iscrowd": 0
+},
+{
+"id": 16,
+"image_id": 5,
+"category_id": 2,
+"bbox": [
+731.9,
+995.9,
+129.2,
+27.2
+],
+"area": 3514.2,
+"iscrowd": 0
+},
+{
+"id": 17,
+"image_id": 5,
+"category_id": 2,
+"bbox": [
+842.4,
+1013.8,
+547.2,
+76.3
+],
+"area": 41751.4,
+"iscrowd": 0
+},
+{
+"id": 18,
+"image_id": 5,
+"category_id": 1,
+"bbox": [
+731.5,
+1010.9,
+79.2,
+82.1
+],
+"area": 6502.3,
+"iscrowd": 0
+},
+{
+"id": 19,
+"image_id": 5,
+"category_id": 1,
+"bbox": [
+944.6,
+1042.6,
+99.4,
+100.8
+],
+"area": 10019.5,
+"iscrowd": 0
+},
+{
+"id": 20,
+"image_id": 6,
+"category_id": 1,
+"bbox": [
+481.0,
+60.5,
+135.4,
+129.6
+],
+"area": 17547.8,
+"iscrowd": 0
+},
+{
+"id": 21,
+"image_id": 7,
+"category_id": 2,
+"bbox": [
+451.8,
+507.0,
+261.8,
+55.8
+],
+"area": 14608.4,
+"iscrowd": 0
+},
+{
+"id": 22,
+"image_id": 7,
+"category_id": 1,
+"bbox": [
+108.0,
+488.2,
+108.0,
+110.9
+],
+"area": 11977.2,
+"iscrowd": 0
+},
+{
+"id": 23,
+"image_id": 8,
+"category_id": 2,
+"bbox": [
+124.1,
+1036.0,
+211.2,
+43.0
+],
+"area": 9081.6,
+"iscrowd": 0
+},
+{
+"id": 24,
+"image_id": 8,
+"category_id": 2,
+"bbox": [
+93.6,
+1224.0,
+338.4,
+53.3
+],
+"area": 18036.7,
+"iscrowd": 0
+},
+{
+"id": 25,
+"image_id": 8,
+"category_id": 2,
+"bbox": [
+100.8,
+953.3,
+331.2,
+46.1
+],
+"area": 15268.3,
+"iscrowd": 0
+},
+{
+"id": 26,
+"image_id": 8,
+"category_id": 2,
+"bbox": [
+417.6,
+334.1,
+406.1,
+367.2
+],
+"area": 149119.9,
+"iscrowd": 0
+},
+{
+"id": 27,
+"image_id": 8,
+"category_id": 1,
+"bbox": [
+692.6,
+495.4,
+396.0,
+155.5
+],
+"area": 61578.0,
+"iscrowd": 0
+},
+{
+"id": 28,
+"image_id": 9,
+"category_id": 2,
+"bbox": [
+77.7,
+1131.0,
+758.2,
+65.9
+],
+"area": 49965.4,
+"iscrowd": 0
+},
+{
+"id": 29,
+"image_id": 9,
+"category_id": 2,
+"bbox": [
+53.3,
+1333.4,
+488.1,
+70.9
+],
+"area": 34606.3,
+"iscrowd": 0
+},
+{
+"id": 30,
+"image_id": 9,
+"category_id": 1,
+"bbox": [
+69.1,
+1057.0,
+132.5,
+133.9
+],
+"area": 17741.8,
+"iscrowd": 0
+},
+{
+"id": 31,
+"image_id": 10,
+"category_id": 2,
+"bbox": [
+142.0,
+499.2,
+644.8,
+59.3
+],
+"area": 38236.6,
+"iscrowd": 0
+},
+{
+"id": 32,
+"image_id": 10,
+"category_id": 2,
+"bbox": [
+140.8,
+1008.0,
+798.8,
+43.6
+],
+"area": 34827.7,
+"iscrowd": 0
+},
+{
+"id": 33,
+"image_id": 10,
+"category_id": 1,
+"bbox": [
+488.2,
+46.1,
+123.8,
+108.0
+],
+"area": 13370.4,
+"iscrowd": 0
+},
+{
+"id": 34,
+"image_id": 11,
+"category_id": 1,
+"bbox": [
+603.4,
+110.9,
+180.0,
+172.8
+],
+"area": 31104.0,
+"iscrowd": 0
+}
+],
+"categories": [
+{
+"id": 1,
+"name": "seal"
+},
+{
+"id": 2,
+"name": "signature"
+}
+]
+}
